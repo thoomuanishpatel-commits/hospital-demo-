@@ -68,13 +68,25 @@ export interface DatabaseSchema {
   queue_entries: QueueEntry[];
 }
 
+interface GlobalWithDb {
+  _dbState?: DatabaseSchema;
+}
+
+const globalWithDb = global as typeof globalThis & GlobalWithDb;
+
 function readDb(): DatabaseSchema {
+  if (globalWithDb._dbState) {
+    return globalWithDb._dbState;
+  }
+
   try {
     const data = fs.readFileSync(DB_PATH, "utf8");
-    return JSON.parse(data);
+    const parsed = JSON.parse(data);
+    globalWithDb._dbState = parsed;
+    return parsed;
   } catch (error) {
     console.error("Error reading database:", error);
-    return {
+    const fallback: DatabaseSchema = {
       dentists: [],
       settings: {
         openingTime: "09:00",
@@ -89,17 +101,22 @@ function readDb(): DatabaseSchema {
       appointments: [],
       queue_entries: []
     };
+    globalWithDb._dbState = fallback;
+    return fallback;
   }
 }
 
 function writeDb(data: DatabaseSchema): void {
+  // Update memory cache (crucial for stateless environments like Vercel)
+  globalWithDb._dbState = data;
+
   try {
-    // Atomic-like synchronous write
+    // Synchronous atomic write to disk (works locally, caught on Vercel)
     const tempPath = `${DB_PATH}.tmp`;
     fs.writeFileSync(tempPath, JSON.stringify(data, null, 2), "utf8");
     fs.renameSync(tempPath, DB_PATH);
   } catch (error) {
-    console.error("Error writing database:", error);
+    console.warn("Disk write failed (expected on read-only serverless hosts like Vercel). Falling back to in-memory state.", error);
   }
 }
 
