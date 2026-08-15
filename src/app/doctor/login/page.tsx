@@ -146,11 +146,19 @@ export default function DoctorLogin() {
           {/* Test Help box */}
           <div className="mt-8 border-t border-brand-muted/10 pt-4 text-center">
             <span className="block text-[9px] font-bold text-brand-gold tracking-wider uppercase mb-2">
-              DOCTOR CREDENTIAL PRESET
+              DOCTOR CREDENTIAL PRESETS
             </span>
-            <span className="block text-[10px] text-brand-ivory/60 font-mono">
-              Username: <span className="text-brand-ivory font-bold">dentist</span> | Password: <span className="text-brand-ivory font-bold">dentist123</span>
-            </span>
+            <div className="flex flex-col space-y-1 text-[10px] text-brand-ivory/60 font-mono">
+              <div>
+                <span className="text-brand-ivory font-bold">Dr. Harris:</span> drharris / harris123
+              </div>
+              <div>
+                <span className="text-brand-ivory font-bold">Dr. Thompson:</span> dentist / dentist123
+              </div>
+              <div>
+                <span className="text-brand-ivory font-bold">Dr. Chen:</span> drchen / chen123
+              </div>
+            </div>
           </div>
         </div>
 
