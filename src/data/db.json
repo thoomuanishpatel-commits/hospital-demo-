@@ -1,0 +1,225 @@
+{
+  "dentists": [
+    {
+      "id": "1",
+      "name": "Dr. Michael Harris, DDS",
+      "specialty": "Chief Dental Surgeon & Implantologist",
+      "queuePrefix": "A"
+    },
+    {
+      "id": "2",
+      "name": "Dr. Emily Thompson, DDS",
+      "specialty": "Aesthetic & Cosmetic Specialist",
+      "queuePrefix": "B"
+    },
+    {
+      "id": "3",
+      "name": "Dr. Andrew Chen, DDS",
+      "specialty": "Orthodontist & Pediatric Lead",
+      "queuePrefix": "C"
+    }
+  ],
+  "settings": {
+    "openingTime": "09:00",
+    "closingTime": "18:00",
+    "lunchStart": "13:00",
+    "lunchEnd": "14:00",
+    "slotDuration": 30,
+    "averageServiceDuration": 20,
+    "isClosed": false
+  },
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "passwordHash": "admin123",
+      "role": "owner"
+    },
+    {
+      "id": "2",
+      "username": "receptionist",
+      "passwordHash": "reception123",
+      "role": "receptionist"
+    },
+    {
+      "id": "3",
+      "username": "dentist",
+      "passwordHash": "dentist123",
+      "role": "dentist",
+      "dentistId": "2"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "0aaddb40-af04-4edf-bf0c-c4b8de705df2",
+      "patientName": "RAJU THOOMU",
+      "phone": "09160460009",
+      "email": "raju.thoomu0009@gmail.com",
+      "treatment": "Dental Implants Consultation",
+      "dentistId": "1",
+      "date": "0033-03-31",
+      "time": "12:00",
+      "status": "confirmed",
+      "qrToken": "197e2cda8de580f97bd1502b816ec2c1",
+      "createdAt": "2026-08-15T04:41:33.328Z"
+    },
+    {
+      "id": "6f80e605-1c2a-4369-bdb7-96cc9cc6f99b",
+      "patientName": "RAJU THOOMU",
+      "phone": "09160460009",
+      "email": "raju.thoomu0009@gmail.com",
+      "treatment": "Cosmetic Dentistry & Veneers",
+      "dentistId": "2",
+      "date": "0044-04-04",
+      "time": "15:00",
+      "status": "checked_in",
+      "qrToken": "8f4204b2ea2627cb10429d2cb0cf20f3",
+      "queueId": "B-1500",
+      "createdAt": "2026-08-15T04:44:38.546Z"
+    },
+    {
+      "id": "e2047d3d-417d-4e2b-9583-77b78e3f9c85",
+      "patientName": "x3x",
+      "phone": "2f",
+      "email": "tx2@iedw.we",
+      "treatment": "Dental Implants Consultation",
+      "dentistId": "1",
+      "date": "22434-04-23",
+      "time": "09:00",
+      "status": "completed",
+      "qrToken": "0f6e2859c974004b958f91efe2fbe2e9",
+      "queueId": "A-0900",
+      "createdAt": "2026-08-15T04:56:18.108Z"
+    },
+    {
+      "id": "bc4ea91b-1306-48c8-9e65-6b87c803af29",
+      "patientName": "Thoomu Anish",
+      "phone": "09160460009",
+      "email": "thoomuanishpatel@gmail.com",
+      "treatment": "Cosmetic Dentistry & Veneers",
+      "dentistId": "2",
+      "date": "0022-02-22",
+      "time": "12:00",
+      "status": "confirmed",
+      "qrToken": "13d9a0e8b25878d2ebe7c124d78f07da",
+      "queueId": "B-1200",
+      "createdAt": "2026-08-15T04:58:39.272Z"
+    },
+    {
+      "id": "26ed2231-9f84-49ef-ab4c-8e92a5303ca4",
+      "patientName": "Thoomu Anish",
+      "phone": "09160460009",
+      "email": "thoomuanishpatel@gmail.com",
+      "treatment": "Cosmetic Dentistry & Veneers",
+      "dentistId": "2",
+      "date": "0022-02-22",
+      "time": "09:00",
+      "status": "completed",
+      "qrToken": "c6b238d2de79f01ed89b096f7a4437a1",
+      "queueId": "B-0900",
+      "createdAt": "2026-08-15T05:10:52.896Z"
+    },
+    {
+      "id": "6097b285-2588-4cff-be04-bf848292ef56",
+      "patientName": "Thoomu Anish",
+      "phone": "09160460009",
+      "email": "thoomuanishpatel@gmail.com",
+      "treatment": "Dental Implants Consultation",
+      "dentistId": "1",
+      "date": "0555-05-05",
+      "time": "15:00",
+      "status": "completed",
+      "qrToken": "cb634c213eaa842b341c6a307f750d4f",
+      "queueId": "A-1500",
+      "createdAt": "2026-08-15T05:32:56.156Z"
+    },
+    {
+      "id": "04f08335-c794-436d-a573-390630821ea2",
+      "patientName": "Thoomu Anish",
+      "phone": "09160460009",
+      "email": "thoomuanishpatel@gmail.com",
+      "treatment": "Cosmetic Dentistry & Veneers",
+      "dentistId": "2",
+      "date": "0022-02-22",
+      "time": "15:00",
+      "status": "confirmed",
+      "qrToken": "f1d846ca93a1171abfe28403797fab29",
+      "queueId": "B-1500",
+      "createdAt": "2026-08-15T05:34:07.152Z"
+    },
+    {
+      "id": "324370dc-aad1-49aa-baf2-726314ab70d4",
+      "patientName": "Thoomu Anish",
+      "phone": "09160460009",
+      "email": "thoomuanishpatel@gmail.com",
+      "treatment": "General Dentistry Checkup",
+      "dentistId": "1",
+      "date": "0666-06-06",
+      "time": "09:00",
+      "status": "confirmed",
+      "qrToken": "c05002212c5fa6a892a18f943718a6a7",
+      "queueId": "A-0900",
+      "createdAt": "2026-08-15T05:34:35.989Z"
+    }
+  ],
+  "queue_entries": [
+    {
+      "id": "bc90fc58-ed77-4213-aca5-3224a4fa5c57",
+      "queueNumber": "B-001",
+      "patientName": "Thoomu Anish",
+      "phone": "09160460009",
+      "treatment": "Cosmetic Dentistry & Veneers",
+      "dentistId": "2",
+      "type": "online",
+      "status": "completed",
+      "priority": "normal",
+      "arrivalTime": "2026-08-15T05:14:14.854Z",
+      "appointmentId": "26ed2231-9f84-49ef-ab4c-8e92a5303ca4",
+      "calledTime": "2026-08-15T05:26:40.530Z",
+      "completedTime": "2026-08-15T05:26:53.461Z"
+    },
+    {
+      "id": "5241bfe3-a505-4eb7-9eca-cfec79316eea",
+      "queueNumber": "A-001",
+      "patientName": "Thoomu Anish",
+      "phone": "09160460009",
+      "treatment": "Dental Implants Consultation",
+      "dentistId": "1",
+      "type": "online",
+      "status": "completed",
+      "priority": "normal",
+      "arrivalTime": "2026-08-15T05:33:16.893Z",
+      "appointmentId": "6097b285-2588-4cff-be04-bf848292ef56",
+      "calledTime": "2026-08-15T05:35:42.388Z",
+      "completedTime": "2026-08-15T05:35:49.959Z"
+    },
+    {
+      "id": "5c260dcf-4b19-4545-a27a-81a5a7440690",
+      "queueNumber": "B-002",
+      "patientName": "RAJU THOOMU",
+      "phone": "09160460009",
+      "treatment": "Cosmetic Dentistry & Veneers",
+      "dentistId": "2",
+      "type": "online",
+      "status": "waiting",
+      "priority": "normal",
+      "arrivalTime": "2026-08-15T05:34:16.107Z",
+      "appointmentId": "6f80e605-1c2a-4369-bdb7-96cc9cc6f99b"
+    },
+    {
+      "id": "86e3a0cb-e4f8-4e64-955c-ac82c4674c63",
+      "queueNumber": "A-002",
+      "patientName": "x3x",
+      "phone": "2f",
+      "treatment": "Dental Implants Consultation",
+      "dentistId": "1",
+      "type": "online",
+      "status": "completed",
+      "priority": "normal",
+      "arrivalTime": "2026-08-15T05:34:45.359Z",
+      "appointmentId": "e2047d3d-417d-4e2b-9583-77b78e3f9c85",
+      "calledTime": "2026-08-15T05:35:51.522Z",
+      "completedTime": "2026-08-15T05:35:52.853Z"
+    }
+  ]
+}
